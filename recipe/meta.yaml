@@ -3,7 +3,7 @@
 
 package:
   name: r-rhino
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 986bcb4a3188d6352ae2e7cbd5587b47e141656db0335ed7cbb130e95a898bf3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
